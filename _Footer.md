@@ -1,0 +1,1 @@
+<img width="741" height="497" alt="vidmagik-mcp-logo" src="https://github.com/user-attachments/assets/8c48c937-3682-42d0-9977-90a3d611e579" />
